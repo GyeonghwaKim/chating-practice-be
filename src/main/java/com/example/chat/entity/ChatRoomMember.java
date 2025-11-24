@@ -16,7 +16,7 @@ public class ChatRoomMember {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @ManyToOne(fetch = FetchType.LAZY)
+    @ManyToOne(fetch = FetchType.LAZY) //지연로딩 - 실제로 접근할때 호출함
     @JoinColumn(name = "chat_room_id", nullable = false)
     private ChatRoom chatRoom;
 
